@@ -1,0 +1,38 @@
+#email {
+  padding: 50px;
+  margin-top: 50px;
+  width: 500px;
+  border: 2px solid;
+  box-sizing: border-box;
+  margin: 50px auto;
+  background-color: ivory;
+}
+
+#confidential {
+  display: inline-block;
+  padding: 50px;
+  border: 5px solid red;
+  font-size: 40px;
+  padding: 10px;
+  margin-left: 110px;
+  margin-top: -380px;
+  transform: rotate(-20deg);
+  background-color: lightcoral;
+}
+
+#top-secret {
+  display: inline-block;
+  padding: 50px;
+  border: 5px solid red;
+  font-size: 35px;
+  padding: 10px;
+  margin-left: 260px;
+  margin-top: 40px;
+  transform: rotate(15deg);
+  background-color: salmon;
+}
+
+.blurred {
+  filter: blur(3px);
+}
+
